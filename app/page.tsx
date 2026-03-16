@@ -12,7 +12,7 @@ export default function Home() {
 
   return (
     <div style={{padding:20}}>
-      <h1>My Task App</h1>
+      <h1>Smart Task Manager</h1>
 
       <input
         value={task}
