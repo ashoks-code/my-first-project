@@ -3,7 +3,7 @@ import { useState } from "react";
 
 export default function Home() {
   const [task, setTask] = useState("");
-  const [list, setList] = useState([]);
+  const [list, setList] = useState<string[]>([]);
 
   const addTask = () => {
     setList([...list, task]);
